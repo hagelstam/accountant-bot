@@ -1,8 +1,8 @@
 [tools]
-terraform = "1.15.0"
-go = "1.26.2"
+terraform = "1.15.5"
+go = "1.26.3"
 tflint = "0.62.0"
-golangci-lint = "2.11.4"
+golangci-lint = "2.12.2"
 
 [env]
 AWS_PROFILE = "MaximAdmin"
