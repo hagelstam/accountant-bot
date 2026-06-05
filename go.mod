@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/auth v0.20.0
 	github.com/aws/aws-lambda-go v1.54.0
 	github.com/go-telegram/bot v1.21.0
-	google.golang.org/api v0.282.0
+	google.golang.org/api v0.283.0
 )
 
 require (
